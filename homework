@@ -1,0 +1,9 @@
+@startuml
+left to right direction
+actor Student
+rectangle 学校サイト {
+  Student --> (小テスト)
+  Student --> (お知らせ閲覧)
+  Student --> (課題提出)
+}
+@enduml
